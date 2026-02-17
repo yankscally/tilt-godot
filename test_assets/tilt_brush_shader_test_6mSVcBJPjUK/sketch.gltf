@@ -1,0 +1,2845 @@
+{
+   "accessors" : [
+      {
+         "bufferView" : 3,
+         "byteOffset" : 764352,
+         "componentType" : 5126,
+         "count" : 264,
+         "name" : "accessor_color_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 348512,
+         "componentType" : 5126,
+         "count" : 7022,
+         "name" : "accessor_color_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 1124832,
+         "componentType" : 5126,
+         "count" : 2864,
+         "name" : "accessor_color_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 739776,
+         "componentType" : 5126,
+         "count" : 512,
+         "name" : "accessor_color_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 70912,
+         "componentType" : 5126,
+         "count" : 1860,
+         "name" : "accessor_color_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 0,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_color_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 1216480,
+         "componentType" : 5126,
+         "count" : 588,
+         "name" : "accessor_color_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 573216,
+         "componentType" : 5126,
+         "count" : 5205,
+         "name" : "accessor_color_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 130432,
+         "componentType" : 5126,
+         "count" : 5745,
+         "name" : "accessor_color_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 34240,
+         "componentType" : 5126,
+         "count" : 1146,
+         "name" : "accessor_color_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 314272,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_color_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 777024,
+         "componentType" : 5126,
+         "count" : 10869,
+         "name" : "accessor_color_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 214368,
+         "componentType" : 5123,
+         "count" : 396,
+         "max" : [ 263 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 88896,
+         "componentType" : 5123,
+         "count" : 36000,
+         "max" : [ 7021 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 320856,
+         "componentType" : 5123,
+         "count" : 14592,
+         "max" : [ 2863 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 212832,
+         "componentType" : 5123,
+         "count" : 768,
+         "max" : [ 511 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 12756,
+         "componentType" : 5123,
+         "count" : 5400,
+         "max" : [ 1859 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 0,
+         "componentType" : 5123,
+         "count" : 3102,
+         "max" : [ 1069 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 350040,
+         "componentType" : 5123,
+         "count" : 882,
+         "max" : [ 587 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 160896,
+         "componentType" : 5123,
+         "count" : 25968,
+         "max" : [ 5204 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 23556,
+         "componentType" : 5123,
+         "count" : 29616,
+         "max" : [ 5744 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 6204,
+         "componentType" : 5123,
+         "count" : 3276,
+         "max" : [ 1145 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 82788,
+         "componentType" : 5123,
+         "count" : 3054,
+         "max" : [ 1069 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 0,
+         "byteOffset" : 215160,
+         "componentType" : 5123,
+         "count" : 52848,
+         "max" : [ 10868 ],
+         "min" : [ 0 ],
+         "name" : "accessor_indices_0_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "SCALAR"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 808272,
+         "componentType" : 5126,
+         "count" : 264,
+         "name" : "accessor_normal_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 436908,
+         "componentType" : 5126,
+         "count" : 7022,
+         "name" : "accessor_normal_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 1237092,
+         "componentType" : 5126,
+         "count" : 2864,
+         "name" : "accessor_normal_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 798960,
+         "componentType" : 5126,
+         "count" : 512,
+         "name" : "accessor_normal_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 75504,
+         "componentType" : 5126,
+         "count" : 1860,
+         "name" : "accessor_normal_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 12840,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_normal_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 1312884,
+         "componentType" : 5126,
+         "count" : 588,
+         "name" : "accessor_normal_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 667896,
+         "componentType" : 5126,
+         "count" : 5205,
+         "name" : "accessor_normal_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 189084,
+         "componentType" : 5126,
+         "count" : 5745,
+         "name" : "accessor_normal_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 39432,
+         "componentType" : 5126,
+         "count" : 1146,
+         "name" : "accessor_normal_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 339804,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_normal_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 941868,
+         "componentType" : 5126,
+         "count" : 10869,
+         "name" : "accessor_normal_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 805104,
+         "componentType" : 5126,
+         "count" : 264,
+         "max" : [ 21.44013977050781, 2.397566795349121, -1.045596241950989 ],
+         "min" : [ 18.0360221862793, -1.041173815727234, -3.760233402252197 ],
+         "name" : "accessor_position_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 352644,
+         "componentType" : 5126,
+         "count" : 7022,
+         "max" : [ 12.21798133850098, 2.532884359359741, -1.096820712089539 ],
+         "min" : [ 9.405036926269531, 0.2065985947847366, -1.741102814674377 ],
+         "name" : "accessor_position_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 1202724,
+         "componentType" : 5126,
+         "count" : 2864,
+         "max" : [ 23.87784385681152, 2.621847867965698, -2.340846061706543 ],
+         "min" : [ 22.0055980682373, -0.08498395979404449, -3.111836194992065 ],
+         "name" : "accessor_position_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 792816,
+         "componentType" : 5126,
+         "count" : 512,
+         "max" : [ 17.40687942504883, 2.682256698608398, -1.52795135974884 ],
+         "min" : [ 15.22361755371094, -0.3177503347396851, -2.630918264389038 ],
+         "name" : "accessor_position_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 53184,
+         "componentType" : 5126,
+         "count" : 1860,
+         "max" : [ 3.980154037475586, 2.39415717124939, -0.1797092258930206 ],
+         "min" : [ 2.206518888473511, 0.4507251679897308, -0.8068408370018005 ],
+         "name" : "accessor_position_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 0,
+         "componentType" : 5126,
+         "count" : 1070,
+         "max" : [ 0.5005378127098083, 2.301634550094604, 0.09169232100248337 ],
+         "min" : [ -0.7861570715904236, 0.4138298034667969, -0.6171621084213257 ],
+         "name" : "accessor_position_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 1305828,
+         "componentType" : 5126,
+         "count" : 588,
+         "max" : [ 27.42779541015625, 1.829471468925476, -2.554971218109131 ],
+         "min" : [ 24.96459770202637, -0.3382747769355774, -3.490351915359497 ],
+         "name" : "accessor_position_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 605436,
+         "componentType" : 5126,
+         "count" : 5205,
+         "max" : [ 15.13479137420654, 2.580532312393188, -1.510776519775391 ],
+         "min" : [ 12.54267024993896, 0.1252074092626572, -2.1933434009552 ],
+         "name" : "accessor_position_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 120144,
+         "componentType" : 5126,
+         "count" : 5745,
+         "max" : [ 6.283938884735107, 2.473798274993896, -0.3548628389835358 ],
+         "min" : [ 4.424393653869629, 0.2770621478557587, -0.9217185974121094 ],
+         "name" : "accessor_position_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 25680,
+         "componentType" : 5126,
+         "count" : 1146,
+         "max" : [ 1.932907342910767, 2.29586124420166, -0.05318345502018929 ],
+         "min" : [ 0.6365451216697693, 0.5994723439216614, -0.5698047876358032 ],
+         "name" : "accessor_position_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 326964,
+         "componentType" : 5126,
+         "count" : 1070,
+         "max" : [ 8.992265701293945, 2.637297391891479, -0.6207903027534485 ],
+         "min" : [ 6.76848840713501, -0.1014468297362328, -1.413012623786926 ],
+         "name" : "accessor_position_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 811440,
+         "componentType" : 5126,
+         "count" : 10869,
+         "max" : [ 27.88504981994629, 11.17055034637451, -2.184325218200684 ],
+         "min" : [ 2.836949110031128, 2.066999197006226, -5.047536849975586 ],
+         "name" : "accessor_position_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 460864,
+         "componentType" : 5126,
+         "count" : 7022,
+         "name" : "accessor_tangent_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 1170656,
+         "componentType" : 5126,
+         "count" : 2864,
+         "name" : "accessor_tangent_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 100672,
+         "componentType" : 5126,
+         "count" : 1860,
+         "name" : "accessor_tangent_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 17120,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_tangent_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 1225888,
+         "componentType" : 5126,
+         "count" : 588,
+         "name" : "accessor_tangent_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 656496,
+         "componentType" : 5126,
+         "count" : 5205,
+         "name" : "accessor_tangent_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 222352,
+         "componentType" : 5126,
+         "count" : 5745,
+         "name" : "accessor_tangent_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 52576,
+         "componentType" : 5126,
+         "count" : 1146,
+         "name" : "accessor_tangent_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 331392,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_tangent_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 950928,
+         "componentType" : 5126,
+         "count" : 10869,
+         "name" : "accessor_tangent_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 768576,
+         "componentType" : 5126,
+         "count" : 264,
+         "name" : "accessor_uv0_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 521172,
+         "componentType" : 5126,
+         "count" : 7022,
+         "name" : "accessor_uv0_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 1271460,
+         "componentType" : 5126,
+         "count" : 2864,
+         "name" : "accessor_uv0_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 747968,
+         "componentType" : 5126,
+         "count" : 512,
+         "name" : "accessor_uv0_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 1,
+         "byteOffset" : 17728,
+         "componentType" : 5126,
+         "count" : 1860,
+         "name" : "accessor_uv0_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "type" : "VEC2"
+      },
+      {
+         "bufferView" : 1,
+         "byteOffset" : 0,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_uv0_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0",
+         "type" : "VEC2"
+      },
+      {
+         "bufferView" : 1,
+         "byteOffset" : 41168,
+         "componentType" : 5126,
+         "count" : 588,
+         "name" : "accessor_uv0_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "type" : "VEC2"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 730356,
+         "componentType" : 5126,
+         "count" : 5205,
+         "name" : "accessor_uv0_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 258024,
+         "componentType" : 5126,
+         "count" : 5745,
+         "name" : "accessor_uv0_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 1,
+         "byteOffset" : 8560,
+         "componentType" : 5126,
+         "count" : 1146,
+         "name" : "accessor_uv0_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0",
+         "type" : "VEC2"
+      },
+      {
+         "bufferView" : 1,
+         "byteOffset" : 32608,
+         "componentType" : 5126,
+         "count" : 1070,
+         "name" : "accessor_uv0_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0",
+         "type" : "VEC2"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 1072296,
+         "componentType" : 5126,
+         "count" : 10869,
+         "name" : "accessor_uv0_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 772800,
+         "componentType" : 5126,
+         "count" : 264,
+         "name" : "accessor_uv1_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 756160,
+         "componentType" : 5126,
+         "count" : 512,
+         "name" : "accessor_uv1_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0",
+         "type" : "VEC4"
+      },
+      {
+         "bufferView" : 2,
+         "byteOffset" : 97824,
+         "componentType" : 5126,
+         "count" : 1860,
+         "name" : "accessor_uv1_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "type" : "VEC3"
+      },
+      {
+         "bufferView" : 3,
+         "byteOffset" : 1235296,
+         "componentType" : 5126,
+         "count" : 588,
+         "name" : "accessor_uv1_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "type" : "VEC4"
+      }
+   ],
+   "asset" : {
+      "copyright" : "Unknown.",
+      "extras" : {
+         "GOOGLE_processor_version" : 346395741
+      },
+      "generator" : "Tilt Brush 23.3.d548293cc",
+      "version" : "2.0"
+   },
+   "bufferViews" : [
+      {
+         "buffer" : 0,
+         "byteLength" : 351804,
+         "byteOffset" : 0,
+         "name" : "ushortBufferView",
+         "target" : 34963
+      },
+      {
+         "buffer" : 0,
+         "byteLength" : 45872,
+         "byteOffset" : 351804,
+         "byteStride" : 8,
+         "name" : "vec2BufferView",
+         "target" : 34962
+      },
+      {
+         "buffer" : 0,
+         "byteLength" : 1319940,
+         "byteOffset" : 397676,
+         "byteStride" : 12,
+         "name" : "vec3BufferView",
+         "target" : 34962
+      },
+      {
+         "buffer" : 0,
+         "byteLength" : 1244704,
+         "byteOffset" : 1717616,
+         "byteStride" : 16,
+         "name" : "vec4BufferView",
+         "target" : 34962
+      }
+   ],
+   "buffers" : [
+      {
+         "byteLength" : 2962320,
+         "name" : "buffer_sketch",
+         "uri" : "sketch.bin"
+      }
+   ],
+   "cameras" : [
+      {
+         "perspective" : {
+            "yfov" : 0.7853981633974483,
+            "znear" : 0.1000000014901161
+         },
+         "type" : "perspective"
+      }
+   ],
+   "extensions" : {
+      "GOOGLE_tilt_brush_techniques" : {
+         "programs" : [
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 0,
+               "name" : "program_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816",
+               "vertexShader" : 12
+            },
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 1,
+               "name" : "program_4391385a-df73-4396-9e33-31e4e4930b27",
+               "vertexShader" : 13
+            },
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 2,
+               "name" : "program_4391aaaa-df73-4396-9e33-31e4e4930b27",
+               "vertexShader" : 14
+            },
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 3,
+               "name" : "program_4391aaaa-df81-4396-9e33-31e4e4930b27",
+               "vertexShader" : 15
+            },
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 4,
+               "name" : "program_44bb800a-fbc3-4592-8426-94ecb05ddec3",
+               "vertexShader" : 16
+            },
+            {
+               "attributes" : [
+                  "a_position",
+                  "a_normal",
+                  "a_color",
+                  "a_vertexId",
+                  "a_texcoord0",
+                  "a_texcoord1"
+               ],
+               "fragmentShader" : 5,
+               "name" : "program_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7",
+               "vertexShader" : 17
+            },
+            {
+               "attributes" : [
+                  "a_position",
+                  "a_normal",
+                  "a_color",
+                  "a_tangent",
+                  "a_texcoord0",
+                  "a_texcoord1"
+               ],
+               "fragmentShader" : 6,
+               "name" : "program_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9",
+               "vertexShader" : 18
+            },
+            {
+               "attributes" : [
+                  "a_position",
+                  "a_normal",
+                  "a_color",
+                  "a_vertexId",
+                  "a_texcoord0",
+                  "a_texcoord1"
+               ],
+               "fragmentShader" : 7,
+               "name" : "program_89d104cd-d012-426b-b5b3-bbaee63ac43c",
+               "vertexShader" : 19
+            },
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 8,
+               "name" : "program_ad1ad437-76e2-450d-a23a-e17f8310b960",
+               "vertexShader" : 20
+            },
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 9,
+               "name" : "program_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6",
+               "vertexShader" : 21
+            },
+            {
+               "attributes" : [ "a_position", "a_normal", "a_color", "a_tangent", "a_texcoord0" ],
+               "fragmentShader" : 10,
+               "name" : "program_cb92b597-94ca-4255-b017-0e3f42f12f9e",
+               "vertexShader" : 22
+            },
+            {
+               "attributes" : [
+                  "a_position",
+                  "a_normal",
+                  "a_color",
+                  "a_tangent",
+                  "a_texcoord0",
+                  "a_texcoord1"
+               ],
+               "fragmentShader" : 11,
+               "name" : "program_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51",
+               "vertexShader" : 23
+            }
+         ],
+         "shaders" : [
+            {
+               "name" : "fragment_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/ChromaticWave-0f0ff7b2-a677-45eb-a7d6-0cd7206f4816/ChromaticWave-0f0ff7b2-a677-45eb-a7d6-0cd7206f4816-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_4391385a-df73-4396-9e33-31e4e4930b27",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Toon-4391385a-df73-4396-9e33-31e4e4930b27/Toon-4391385a-df73-4396-9e33-31e4e4930b27-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_4391aaaa-df73-4396-9e33-31e4e4930b27",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Disco-4391aaaa-df73-4396-9e33-31e4e4930b27/Disco-4391aaaa-df73-4396-9e33-31e4e4930b27-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_4391aaaa-df81-4396-9e33-31e4e4930b27",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/LightWire-4391aaaa-df81-4396-9e33-31e4e4930b27/LightWire-4391aaaa-df81-4396-9e33-31e4e4930b27-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_44bb800a-fbc3-4592-8426-94ecb05ddec3",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Streamers-44bb800a-fbc3-4592-8426-94ecb05ddec3/Streamers-44bb800a-fbc3-4592-8426-94ecb05ddec3-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Dots-6a1cf9f9-032c-45ec-9b1d-a6680bee30f7/Dots-6a1cf9f9-032c-45ec-9b1d-a6680bee30f7-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/HyperGrid-6a1cf9f9-032c-45ec-9b6e-a6680bee32e9/HyperGrid-6a1cf9f9-032c-45ec-9b6e-a6680bee32e9-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_89d104cd-d012-426b-b5b3-bbaee63ac43c",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Bubbles-89d104cd-d012-426b-b5b3-bbaee63ac43c/Bubbles-89d104cd-d012-426b-b5b3-bbaee63ac43c-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_ad1ad437-76e2-450d-a23a-e17f8310b960",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Rainbow-ad1ad437-76e2-450d-a23a-e17f8310b960/Rainbow-ad1ad437-76e2-450d-a23a-e17f8310b960-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/NeonPulse-b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6/NeonPulse-b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_cb92b597-94ca-4255-b017-0e3f42f12f9e",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Fire-cb92b597-94ca-4255-b017-0e3f42f12f9e/Fire-cb92b597-94ca-4255-b017-0e3f42f12f9e-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "fragment_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51",
+               "type" : 35632,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Electricity-f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51/Electricity-f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51-v10.0-fragment.glsl"
+            },
+            {
+               "name" : "vertex_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/ChromaticWave-0f0ff7b2-a677-45eb-a7d6-0cd7206f4816/ChromaticWave-0f0ff7b2-a677-45eb-a7d6-0cd7206f4816-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_4391385a-df73-4396-9e33-31e4e4930b27",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Toon-4391385a-df73-4396-9e33-31e4e4930b27/Toon-4391385a-df73-4396-9e33-31e4e4930b27-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_4391aaaa-df73-4396-9e33-31e4e4930b27",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Disco-4391aaaa-df73-4396-9e33-31e4e4930b27/Disco-4391aaaa-df73-4396-9e33-31e4e4930b27-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_4391aaaa-df81-4396-9e33-31e4e4930b27",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/LightWire-4391aaaa-df81-4396-9e33-31e4e4930b27/LightWire-4391aaaa-df81-4396-9e33-31e4e4930b27-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_44bb800a-fbc3-4592-8426-94ecb05ddec3",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Streamers-44bb800a-fbc3-4592-8426-94ecb05ddec3/Streamers-44bb800a-fbc3-4592-8426-94ecb05ddec3-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Dots-6a1cf9f9-032c-45ec-9b1d-a6680bee30f7/Dots-6a1cf9f9-032c-45ec-9b1d-a6680bee30f7-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/HyperGrid-6a1cf9f9-032c-45ec-9b6e-a6680bee32e9/HyperGrid-6a1cf9f9-032c-45ec-9b6e-a6680bee32e9-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_89d104cd-d012-426b-b5b3-bbaee63ac43c",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Bubbles-89d104cd-d012-426b-b5b3-bbaee63ac43c/Bubbles-89d104cd-d012-426b-b5b3-bbaee63ac43c-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_ad1ad437-76e2-450d-a23a-e17f8310b960",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Rainbow-ad1ad437-76e2-450d-a23a-e17f8310b960/Rainbow-ad1ad437-76e2-450d-a23a-e17f8310b960-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/NeonPulse-b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6/NeonPulse-b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_cb92b597-94ca-4255-b017-0e3f42f12f9e",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Fire-cb92b597-94ca-4255-b017-0e3f42f12f9e/Fire-cb92b597-94ca-4255-b017-0e3f42f12f9e-v10.0-vertex.glsl"
+            },
+            {
+               "name" : "vertex_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51",
+               "type" : 35633,
+               "uri" : "https://www.tiltbrush.com/shaders/brushes/Electricity-f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51/Electricity-f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51-v10.0-vertex.glsl"
+            }
+         ],
+         "techniques" : [
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816",
+               "parameters" : {
+                  "EmissionGain" : {
+                     "type" : 5126
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35665
+                  }
+               },
+               "program" : 0,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_EmissionGain" : "EmissionGain",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_4391385a-df73-4396-9e33-31e4e4930b27",
+               "parameters" : {
+                  "OutlineMax" : {
+                     "type" : 5126
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35665
+                  }
+               },
+               "program" : 1,
+               "states" : {
+                  "enable" : [ 2929, 2884 ],
+                  "functions" : {
+                     "depthMask" : [ true ]
+                  }
+               },
+               "uniforms" : {
+                  "u_OutlineMax" : "OutlineMax",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_4391aaaa-df73-4396-9e33-31e4e4930b27",
+               "parameters" : {
+                  "Color" : {
+                     "type" : 35666
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "Shininess" : {
+                     "type" : 5126
+                  },
+                  "SpecColor" : {
+                     "type" : 35666
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35665
+                  }
+               },
+               "program" : 2,
+               "states" : {
+                  "enable" : [ 2929, 2884 ],
+                  "functions" : {
+                     "depthMask" : [ true ]
+                  }
+               },
+               "uniforms" : {
+                  "u_Color" : "Color",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_Shininess" : "Shininess",
+                  "u_SpecColor" : "SpecColor",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_4391aaaa-df81-4396-9e33-31e4e4930b27",
+               "parameters" : {
+                  "Color" : {
+                     "type" : 35666
+                  },
+                  "MainTex" : {
+                     "type" : 35678
+                  },
+                  "MainTex_TexelSize" : {
+                     "type" : 35666
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "Shininess" : {
+                     "type" : 5126
+                  },
+                  "SpecColor" : {
+                     "type" : 35666
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35665
+                  }
+               },
+               "program" : 3,
+               "states" : {
+                  "enable" : [ 2929, 2884 ],
+                  "functions" : {
+                     "depthMask" : [ true ]
+                  }
+               },
+               "uniforms" : {
+                  "u_Color" : "Color",
+                  "u_MainTex" : "MainTex",
+                  "u_MainTex_TexelSize" : "MainTex_TexelSize",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_Shininess" : "Shininess",
+                  "u_SpecColor" : "SpecColor",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_44bb800a-fbc3-4592-8426-94ecb05ddec3",
+               "parameters" : {
+                  "DisplacementIntensity" : {
+                     "type" : 5126
+                  },
+                  "EmissionGain" : {
+                     "type" : 5126
+                  },
+                  "MainTex" : {
+                     "type" : 35678
+                  },
+                  "MainTex_TexelSize" : {
+                     "type" : 35666
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "Scroll1" : {
+                     "type" : 5126
+                  },
+                  "Scroll2" : {
+                     "type" : 5126
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35664
+                  }
+               },
+               "program" : 4,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_DisplacementIntensity" : "DisplacementIntensity",
+                  "u_EmissionGain" : "EmissionGain",
+                  "u_MainTex" : "MainTex",
+                  "u_MainTex_TexelSize" : "MainTex_TexelSize",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_Scroll1" : "Scroll1",
+                  "u_Scroll2" : "Scroll2",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_texcoord0" : "texcoord0",
+                  "a_texcoord1" : "texcoord1",
+                  "a_vertexId" : "vertexId"
+               },
+               "name" : "technique_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7",
+               "parameters" : {
+                  "BaseGain" : {
+                     "type" : 5126
+                  },
+                  "EmissionGain" : {
+                     "type" : 5126
+                  },
+                  "MainTex" : {
+                     "type" : 35678
+                  },
+                  "MainTex_TexelSize" : {
+                     "type" : 35666
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "TintColor" : {
+                     "type" : 35666
+                  },
+                  "WaveformFreq" : {
+                     "type" : 5126
+                  },
+                  "WaveformIntensity" : {
+                     "type" : 35666
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35666
+                  },
+                  "texcoord1" : {
+                     "semantic" : "TEXCOORD_1",
+                     "type" : 35666
+                  },
+                  "vertexId" : {
+                     "type" : 5126
+                  }
+               },
+               "program" : 5,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_BaseGain" : "BaseGain",
+                  "u_EmissionGain" : "EmissionGain",
+                  "u_MainTex" : "MainTex",
+                  "u_MainTex_TexelSize" : "MainTex_TexelSize",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_TintColor" : "TintColor",
+                  "u_WaveformFreq" : "WaveformFreq",
+                  "u_WaveformIntensity" : "WaveformIntensity",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0",
+                  "a_texcoord1" : "texcoord1"
+               },
+               "name" : "technique_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9",
+               "parameters" : {
+                  "MainTex" : {
+                     "type" : 35678
+                  },
+                  "MainTex_TexelSize" : {
+                     "type" : 35666
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "TintColor" : {
+                     "type" : 35666
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35664
+                  },
+                  "texcoord1" : {
+                     "semantic" : "TEXCOORD_1",
+                     "type" : 35666
+                  }
+               },
+               "program" : 6,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_MainTex" : "MainTex",
+                  "u_MainTex_TexelSize" : "MainTex_TexelSize",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_TintColor" : "TintColor",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_texcoord0" : "texcoord0",
+                  "a_texcoord1" : "texcoord1",
+                  "a_vertexId" : "vertexId"
+               },
+               "name" : "technique_89d104cd-d012-426b-b5b3-bbaee63ac43c",
+               "parameters" : {
+                  "MainTex" : {
+                     "type" : 35678
+                  },
+                  "MainTex_TexelSize" : {
+                     "type" : 35666
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "ScrollJitterFrequency" : {
+                     "type" : 5126
+                  },
+                  "ScrollJitterIntensity" : {
+                     "type" : 5126
+                  },
+                  "ScrollRate" : {
+                     "type" : 5126
+                  },
+                  "SpreadRate" : {
+                     "type" : 5126
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35666
+                  },
+                  "texcoord1" : {
+                     "semantic" : "TEXCOORD_1",
+                     "type" : 35666
+                  },
+                  "vertexId" : {
+                     "type" : 5126
+                  }
+               },
+               "program" : 7,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_MainTex" : "MainTex",
+                  "u_MainTex_TexelSize" : "MainTex_TexelSize",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_ScrollJitterFrequency" : "ScrollJitterFrequency",
+                  "u_ScrollJitterIntensity" : "ScrollJitterIntensity",
+                  "u_ScrollRate" : "ScrollRate",
+                  "u_SpreadRate" : "SpreadRate",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_ad1ad437-76e2-450d-a23a-e17f8310b960",
+               "parameters" : {
+                  "EmissionGain" : {
+                     "type" : 5126
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35664
+                  }
+               },
+               "program" : 8,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_EmissionGain" : "EmissionGain",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6",
+               "parameters" : {
+                  "EmissionGain" : {
+                     "type" : 5126
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35665
+                  }
+               },
+               "program" : 9,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_EmissionGain" : "EmissionGain",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0"
+               },
+               "name" : "technique_cb92b597-94ca-4255-b017-0e3f42f12f9e",
+               "parameters" : {
+                  "DisplacementIntensity" : {
+                     "type" : 5126
+                  },
+                  "EmissionGain" : {
+                     "type" : 5126
+                  },
+                  "MainTex" : {
+                     "type" : 35678
+                  },
+                  "MainTex_TexelSize" : {
+                     "type" : 35666
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "Scroll1" : {
+                     "type" : 5126
+                  },
+                  "Scroll2" : {
+                     "type" : 5126
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35664
+                  }
+               },
+               "program" : 10,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_DisplacementIntensity" : "DisplacementIntensity",
+                  "u_EmissionGain" : "EmissionGain",
+                  "u_MainTex" : "MainTex",
+                  "u_MainTex_TexelSize" : "MainTex_TexelSize",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_Scroll1" : "Scroll1",
+                  "u_Scroll2" : "Scroll2",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            },
+            {
+               "attributes" : {
+                  "a_color" : "color",
+                  "a_normal" : "normal",
+                  "a_position" : "position",
+                  "a_tangent" : "tangent",
+                  "a_texcoord0" : "texcoord0",
+                  "a_texcoord1" : "texcoord1"
+               },
+               "name" : "technique_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51",
+               "parameters" : {
+                  "DisplacementIntensity" : {
+                     "type" : 5126
+                  },
+                  "EmissionGain" : {
+                     "type" : 5126
+                  },
+                  "SceneLight_0_color" : {
+                     "node" : 20,
+                     "type" : 35666
+                  },
+                  "SceneLight_0_matrix" : {
+                     "node" : 20,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "SceneLight_1_color" : {
+                     "node" : 21,
+                     "type" : 35666
+                  },
+                  "SceneLight_1_matrix" : {
+                     "node" : 21,
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "ambient_light_color" : {
+                     "type" : 35666
+                  },
+                  "color" : {
+                     "semantic" : "COLOR",
+                     "type" : 35666
+                  },
+                  "modelViewMatrix" : {
+                     "semantic" : "MODELVIEW",
+                     "type" : 35676
+                  },
+                  "normal" : {
+                     "semantic" : "NORMAL",
+                     "type" : 35665
+                  },
+                  "normalMatrix" : {
+                     "semantic" : "MODELVIEWINVERSETRANSPOSE",
+                     "type" : 35675
+                  },
+                  "position" : {
+                     "semantic" : "POSITION",
+                     "type" : 35665
+                  },
+                  "projectionMatrix" : {
+                     "semantic" : "PROJECTION",
+                     "type" : 35676
+                  },
+                  "tangent" : {
+                     "semantic" : "TANGENT",
+                     "type" : 35666
+                  },
+                  "texcoord0" : {
+                     "semantic" : "TEXCOORD_0",
+                     "type" : 35664
+                  },
+                  "texcoord1" : {
+                     "semantic" : "TEXCOORD_1",
+                     "type" : 35665
+                  }
+               },
+               "program" : 11,
+               "states" : {
+                  "enable" : [ 2929, 3042 ],
+                  "functions" : {
+                     "blendFuncSeparate" : [ 1, 1, 1, 1 ],
+                     "depthMask" : [ false ]
+                  }
+               },
+               "uniforms" : {
+                  "u_DisplacementIntensity" : "DisplacementIntensity",
+                  "u_EmissionGain" : "EmissionGain",
+                  "u_SceneLight_0_color" : "SceneLight_0_color",
+                  "u_SceneLight_0_matrix" : "SceneLight_0_matrix",
+                  "u_SceneLight_1_color" : "SceneLight_1_color",
+                  "u_SceneLight_1_matrix" : "SceneLight_1_matrix",
+                  "u_ambient_light_color" : "ambient_light_color",
+                  "u_modelViewMatrix" : "modelViewMatrix",
+                  "u_normalMatrix" : "normalMatrix",
+                  "u_projectionMatrix" : "projectionMatrix"
+               }
+            }
+         ]
+      },
+      "KHR_lights_punctual" : {
+         "lights" : [
+            {
+               "color" : [ 1, 0.9333333333333333, 0.8666666666666667 ],
+               "intensity" : 0.25,
+               "name" : "headLight",
+               "type" : "directional"
+            },
+            {
+               "color" : [ 1, 0.9333333333333333, 0.8666666666666667 ],
+               "intensity" : 0.324999988079071,
+               "name" : "keyLight",
+               "type" : "directional"
+            }
+         ]
+      }
+   },
+   "extensionsUsed" : [
+      "GOOGLE_tilt_brush_techniques",
+      "GOOGLE_backgrounds",
+      "GOOGLE_camera_settings",
+      "KHR_lights_punctual"
+   ],
+   "extras" : {
+      "GOOGLE_initial_camera_motion" : {
+         "motionPath" : "FULL_ROTATION"
+      },
+      "GOOGLE_lighting_rig" : {
+         "disableShadows" : false
+      }
+   },
+   "images" : [
+      {
+         "name" : "image_4391aaaa-df81-4396-9e33-31e4e4930b27_MainTex",
+         "uri" : "https://www.tiltbrush.com/shaders/brushes/LightWire-4391aaaa-df81-4396-9e33-31e4e4930b27/LightWire-4391aaaa-df81-4396-9e33-31e4e4930b27-v10.0-MainTex.png"
+      },
+      {
+         "name" : "image_44bb800a-fbc3-4592-8426-94ecb05ddec3_MainTex",
+         "uri" : "https://www.tiltbrush.com/shaders/brushes/Streamers-44bb800a-fbc3-4592-8426-94ecb05ddec3/Streamers-44bb800a-fbc3-4592-8426-94ecb05ddec3-v10.0-MainTex.png"
+      },
+      {
+         "name" : "image_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_MainTex",
+         "uri" : "https://www.tiltbrush.com/shaders/brushes/Dots-6a1cf9f9-032c-45ec-9b1d-a6680bee30f7/Dots-6a1cf9f9-032c-45ec-9b1d-a6680bee30f7-v10.0-MainTex.png"
+      },
+      {
+         "name" : "image_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_MainTex",
+         "uri" : "https://www.tiltbrush.com/shaders/brushes/HyperGrid-6a1cf9f9-032c-45ec-9b6e-a6680bee32e9/HyperGrid-6a1cf9f9-032c-45ec-9b6e-a6680bee32e9-v10.0-MainTex.png"
+      },
+      {
+         "name" : "image_89d104cd-d012-426b-b5b3-bbaee63ac43c_MainTex",
+         "uri" : "https://www.tiltbrush.com/shaders/brushes/Bubbles-89d104cd-d012-426b-b5b3-bbaee63ac43c/Bubbles-89d104cd-d012-426b-b5b3-bbaee63ac43c-v10.0-MainTex.png"
+      },
+      {
+         "name" : "image_cb92b597-94ca-4255-b017-0e3f42f12f9e_MainTex",
+         "uri" : "https://www.tiltbrush.com/shaders/brushes/Fire-cb92b597-94ca-4255-b017-0e3f42f12f9e/Fire-cb92b597-94ca-4255-b017-0e3f42f12f9e-v10.0-MainTex.png"
+      }
+   ],
+   "materials" : [
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 0,
+               "values" : {
+                  "EmissionGain" : 0.45,
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 1,
+               "values" : {
+                  "OutlineMax" : 0.005,
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_4391385a-df73-4396-9e33-31e4e4930b27"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 2,
+               "values" : {
+                  "Color" : [ 0, 0, 0, 1 ],
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "Shininess" : 0.65,
+                  "SpecColor" : [ 0.5147059, 0.5147059, 0.5147059, 0 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_4391aaaa-df73-4396-9e33-31e4e4930b27"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 3,
+               "values" : {
+                  "Color" : [ 1, 1, 1, 1 ],
+                  "MainTex" : 0,
+                  "MainTex_TexelSize" : [ 0.001953125, 0.0078125, 512, 128 ],
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "Shininess" : 0.8100000000000001,
+                  "SpecColor" : [ 0.3455882, 0.3455882, 0.3455882, 0 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_4391aaaa-df81-4396-9e33-31e4e4930b27"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 4,
+               "values" : {
+                  "DisplacementIntensity" : 0.02,
+                  "EmissionGain" : 0.4,
+                  "MainTex" : 1,
+                  "MainTex_TexelSize" : [ 0.00390625, 0.00390625, 256, 256 ],
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "Scroll1" : 1,
+                  "Scroll2" : 3,
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_44bb800a-fbc3-4592-8426-94ecb05ddec3"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 5,
+               "values" : {
+                  "BaseGain" : 0.4,
+                  "EmissionGain" : 300,
+                  "MainTex" : 2,
+                  "MainTex_TexelSize" : [ 0.001953125, 0.001953125, 512, 512 ],
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "TintColor" : [ 1, 1, 1, 1 ],
+                  "WaveformFreq" : 0.1,
+                  "WaveformIntensity" : [ 0, 15, 0, 0 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 6,
+               "values" : {
+                  "MainTex" : 3,
+                  "MainTex_TexelSize" : [ 0.00390625, 0.00390625, 256, 256 ],
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "TintColor" : [ 0.9999999000000001, 0.9999999000000001, 0.9999999000000001, 1 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 7,
+               "values" : {
+                  "MainTex" : 4,
+                  "MainTex_TexelSize" : [ 0.001953125, 0.001953125, 512, 512 ],
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "ScrollJitterFrequency" : 0.2,
+                  "ScrollJitterIntensity" : 0.002,
+                  "ScrollRate" : 0.5,
+                  "SpreadRate" : 1.539,
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_89d104cd-d012-426b-b5b3-bbaee63ac43c"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 8,
+               "values" : {
+                  "EmissionGain" : 0.65,
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_ad1ad437-76e2-450d-a23a-e17f8310b960"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 9,
+               "values" : {
+                  "EmissionGain" : 0.5,
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 10,
+               "values" : {
+                  "DisplacementIntensity" : 0.1,
+                  "EmissionGain" : 0.5,
+                  "MainTex" : 5,
+                  "MainTex_TexelSize" : [ 0.00390625, 0.00390625, 256, 256 ],
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "Scroll1" : 20,
+                  "Scroll2" : 0,
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_cb92b597-94ca-4255-b017-0e3f42f12f9e"
+      },
+      {
+         "extensions" : {
+            "GOOGLE_tilt_brush_techniques" : {
+               "technique" : 11,
+               "values" : {
+                  "DisplacementIntensity" : 2,
+                  "EmissionGain" : 0.2,
+                  "SceneLight_0_color" : [ 0.7780392, 0.8156863, 0.9913726, 1 ],
+                  "SceneLight_1_color" : [ 0.4282353, 0.4211765, 0.3458824, 1 ],
+                  "ambient_light_color" : [ 0.3921569, 0.3921569, 0.3921569, 1 ]
+               }
+            }
+         },
+         "name" : "material_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51"
+      }
+   ],
+   "meshes" : [
+      {
+         "name" : "mesh_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 0,
+                  "NORMAL" : 24,
+                  "POSITION" : 36,
+                  "TEXCOORD_0" : 58,
+                  "TEXCOORD_1" : 70
+               },
+               "indices" : 12,
+               "material" : 7,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 1,
+                  "NORMAL" : 25,
+                  "POSITION" : 37,
+                  "TANGENT" : 48,
+                  "TEXCOORD_0" : 59
+               },
+               "indices" : 13,
+               "material" : 0,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 2,
+                  "NORMAL" : 26,
+                  "POSITION" : 38,
+                  "TANGENT" : 49,
+                  "TEXCOORD_0" : 60
+               },
+               "indices" : 14,
+               "material" : 2,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 3,
+                  "NORMAL" : 27,
+                  "POSITION" : 39,
+                  "TEXCOORD_0" : 61,
+                  "TEXCOORD_1" : 71
+               },
+               "indices" : 15,
+               "material" : 5,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 4,
+                  "NORMAL" : 28,
+                  "POSITION" : 40,
+                  "TANGENT" : 50,
+                  "TEXCOORD_0" : 62,
+                  "TEXCOORD_1" : 72
+               },
+               "indices" : 16,
+               "material" : 11,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 5,
+                  "NORMAL" : 29,
+                  "POSITION" : 41,
+                  "TANGENT" : 51,
+                  "TEXCOORD_0" : 63
+               },
+               "indices" : 17,
+               "material" : 10,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 6,
+                  "NORMAL" : 30,
+                  "POSITION" : 42,
+                  "TANGENT" : 52,
+                  "TEXCOORD_0" : 64,
+                  "TEXCOORD_1" : 73
+               },
+               "indices" : 18,
+               "material" : 6,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 7,
+                  "NORMAL" : 31,
+                  "POSITION" : 43,
+                  "TANGENT" : 53,
+                  "TEXCOORD_0" : 65
+               },
+               "indices" : 19,
+               "material" : 3,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 8,
+                  "NORMAL" : 32,
+                  "POSITION" : 44,
+                  "TANGENT" : 54,
+                  "TEXCOORD_0" : 66
+               },
+               "indices" : 20,
+               "material" : 9,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 9,
+                  "NORMAL" : 33,
+                  "POSITION" : 45,
+                  "TANGENT" : 55,
+                  "TEXCOORD_0" : 67
+               },
+               "indices" : 21,
+               "material" : 8,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 10,
+                  "NORMAL" : 34,
+                  "POSITION" : 46,
+                  "TANGENT" : 56,
+                  "TEXCOORD_0" : 68
+               },
+               "indices" : 22,
+               "material" : 4,
+               "mode" : 4
+            }
+         ]
+      },
+      {
+         "name" : "mesh_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0",
+         "primitives" : [
+            {
+               "attributes" : {
+                  "COLOR_0" : 11,
+                  "NORMAL" : 35,
+                  "POSITION" : 47,
+                  "TANGENT" : 57,
+                  "TEXCOORD_0" : 69
+               },
+               "indices" : 23,
+               "material" : 1,
+               "mode" : 4
+            }
+         ]
+      }
+   ],
+   "nodes" : [
+      {
+         "children" : [ 1 ],
+         "name" : "node_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0"
+      },
+      {
+         "mesh" : 0,
+         "name" : "node_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0_mesh_Bubbles_89d104cd-d012-426b-b5b3-bbaee63ac43c_0_i0"
+      },
+      {
+         "children" : [ 3 ],
+         "name" : "node_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0"
+      },
+      {
+         "mesh" : 1,
+         "name" : "node_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0_mesh_ChromaticWave_0f0ff7b2-a677-45eb-a7d6-0cd7206f4816_0_i0"
+      },
+      {
+         "children" : [ 5 ],
+         "name" : "node_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0"
+      },
+      {
+         "mesh" : 2,
+         "name" : "node_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0_mesh_Disco_4391aaaa-df73-4396-9e33-31e4e4930b27_0_i0"
+      },
+      {
+         "children" : [ 7 ],
+         "name" : "node_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0"
+      },
+      {
+         "mesh" : 3,
+         "name" : "node_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0_mesh_Dots_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_0_i0"
+      },
+      {
+         "children" : [ 9 ],
+         "name" : "node_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0"
+      },
+      {
+         "mesh" : 4,
+         "name" : "node_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0_mesh_Electricity_f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51_0_i0"
+      },
+      {
+         "children" : [ 11 ],
+         "name" : "node_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0"
+      },
+      {
+         "mesh" : 5,
+         "name" : "node_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0_mesh_Fire_cb92b597-94ca-4255-b017-0e3f42f12f9e_0_i0"
+      },
+      {
+         "children" : [ 13 ],
+         "name" : "node_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0"
+      },
+      {
+         "mesh" : 6,
+         "name" : "node_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0_mesh_HyperGrid_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_0_i0"
+      },
+      {
+         "children" : [ 15 ],
+         "name" : "node_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0"
+      },
+      {
+         "mesh" : 7,
+         "name" : "node_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0_mesh_LightWire_4391aaaa-df81-4396-9e33-31e4e4930b27_0_i0"
+      },
+      {
+         "children" : [ 17 ],
+         "name" : "node_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0"
+      },
+      {
+         "mesh" : 8,
+         "name" : "node_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0_mesh_NeonPulse_b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6_0_i0"
+      },
+      {
+         "children" : [ 19 ],
+         "name" : "node_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0"
+      },
+      {
+         "mesh" : 9,
+         "name" : "node_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0_mesh_Rainbow_ad1ad437-76e2-450d-a23a-e17f8310b960_0_i0"
+      },
+      {
+         "matrix" : [
+            0.898794,
+            0.2191856,
+            -0.3796406,
+            0,
+            -0.4383712,
+            0.449397,
+            -0.7783785,
+            0,
+            -1.490116e-08,
+            0.8660253999999999,
+            0.4999999,
+            0,
+            0,
+            0,
+            0.065,
+            1
+         ],
+         "name" : "node_SceneLight_0_i1"
+      },
+      {
+         "matrix" : [
+            0.7660444,
+            -0.4924039,
+            -0.4131759,
+            0,
+            -0.6427876,
+            -0.5868242,
+            -0.4924039,
+            0,
+            8.940697e-08,
+            0.6427876,
+            -0.7660446,
+            0,
+            0,
+            0,
+            0.065,
+            1
+         ],
+         "name" : "node_SceneLight_1_i2"
+      },
+      {
+         "children" : [ 23 ],
+         "name" : "node_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0"
+      },
+      {
+         "mesh" : 10,
+         "name" : "node_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0_mesh_Streamers_44bb800a-fbc3-4592-8426-94ecb05ddec3_0_i0"
+      },
+      {
+         "children" : [ 25 ],
+         "name" : "node_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0"
+      },
+      {
+         "mesh" : 11,
+         "name" : "node_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0_mesh_Toon_4391385a-df73-4396-9e33-31e4e4930b27_0_i0"
+      },
+      {
+         "children" : [ 27 ]
+      },
+      {
+         "children" : [ 28 ],
+         "extras" : {
+            "isTransformNode" : 1
+         },
+         "translation" : [ 11.30658529606694, 4.322099314327615, -3.223608929068897 ]
+      },
+      {
+         "children" : [ 10, 20, 21, 18, 8, 16, 22, 2, 14, 6, 0, 24, 4, 12 ],
+         "translation" : [ -11.30658529606694, -4.322099314327615, 3.223608929068897 ]
+      },
+      {
+         "camera" : 0,
+         "children" : [ 30 ],
+         "rotation" : [
+            -0.03695592571149707,
+            0.01584087686451753,
+            0.0005858881558389244,
+            0.9991911643474628
+         ],
+         "translation" : [ 12.25074557175743, 6.578060624737478, 27.59883807741238 ]
+      },
+      {
+         "extensions" : {
+            "KHR_lights_punctual" : {
+               "light" : 0
+            }
+         },
+         "extras" : {
+            "isHeadLight" : 1
+         },
+         "name" : "headLightNode",
+         "translation" : [ -17.67800022911906, 8.839000114559532, 8.839000114559532 ]
+      },
+      {
+         "extensions" : {
+            "KHR_lights_punctual" : {
+               "light" : 1
+            }
+         },
+         "extras" : {
+            "isKeyLight" : 1
+         },
+         "name" : "keyLightNode",
+         "rotation" : [ -0.7505326882858236, -0.3752663441429118, 0, 0.5439447166468927 ],
+         "scale" : [ 0, 0, 17.85478023141026 ],
+         "translation" : [ -5.91911768656202, 38.13060734541746, -19.95752725408132 ]
+      }
+   ],
+   "samplers" : [
+      {
+         "magFilter" : 9729,
+         "minFilter" : 9987,
+         "name" : "sampler_LINEAR_LINEAR_MIPMAP_LINEAR_REPEAT",
+         "wrapS" : 10497,
+         "wrapT" : 10497
+      }
+   ],
+   "scene" : 0,
+   "scenes" : [
+      {
+         "extensions" : {
+            "GOOGLE_backgrounds" : {
+               "color" : [ 0, 0, 0 ]
+            },
+            "GOOGLE_camera_settings" : {
+               "pivot" : [ 11.74679756164551, 5.40047025680542, 11.70912933349609 ]
+            }
+         },
+         "extras" : {
+            "GOOGLE_camera_index" : {
+               "cameraIndex" : 0,
+               "nodeIndex" : 29
+            },
+            "GOOGLE_geometry_data" : {
+               "stats" : {
+                  "centroid" : [ 11.93566254484824, 2.421046882596946, -2.10274702267106 ],
+                  "radius" : 17.67800022911906,
+                  "stdev" : 7.611323870245625
+               },
+               "visualCenterPoint" : [ 11.30658529606694, 4.322099314327615, -3.223608929068897 ]
+            },
+            "TB_Environment" : "Standard",
+            "TB_EnvironmentGuid" : "ab080599-e465-4a6d-8587-43bf495af68b",
+            "TB_FogColor" : "0.1647059, 0.1647059, 0.2078431",
+            "TB_FogDensity" : "0.0025",
+            "TB_SkyColorA" : "0.2745098, 0.2745098, 0.3176471",
+            "TB_SkyColorB" : "0.03529412, 0.03529412, 0.08627451",
+            "TB_SkyColorHorizon" : "0.2745098, 0.2745098, 0.3176471",
+            "TB_SkyColorZenith" : "0.03529412, 0.03529412, 0.08627451",
+            "TB_SkyGradientDirection" : "0, 1, 0",
+            "TB_UseGradient" : "true"
+         },
+         "name" : "defaultScene",
+         "nodes" : [ 26, 29, 31 ]
+      }
+   ],
+   "textures" : [
+      {
+         "name" : "texture_4391aaaa-df81-4396-9e33-31e4e4930b27_MainTex",
+         "sampler" : 0,
+         "source" : 0
+      },
+      {
+         "name" : "texture_44bb800a-fbc3-4592-8426-94ecb05ddec3_MainTex",
+         "sampler" : 0,
+         "source" : 1
+      },
+      {
+         "name" : "texture_6a1cf9f9-032c-45ec-9b1d-a6680bee30f7_MainTex",
+         "sampler" : 0,
+         "source" : 2
+      },
+      {
+         "name" : "texture_6a1cf9f9-032c-45ec-9b6e-a6680bee32e9_MainTex",
+         "sampler" : 0,
+         "source" : 3
+      },
+      {
+         "name" : "texture_89d104cd-d012-426b-b5b3-bbaee63ac43c_MainTex",
+         "sampler" : 0,
+         "source" : 4
+      },
+      {
+         "name" : "texture_cb92b597-94ca-4255-b017-0e3f42f12f9e_MainTex",
+         "sampler" : 0,
+         "source" : 5
+      }
+   ]
+}

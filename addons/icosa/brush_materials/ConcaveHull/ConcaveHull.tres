@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cbku723ds5hfw"]
+
+[resource]
+resource_name = "ConcaveHull"
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+roughness = 0.5
+emission_enabled = true
+emission_energy_multiplier = 0.5
